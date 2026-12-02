@@ -1,6 +1,6 @@
 # Hi, I'm Jawaher 👋
 
-**Senior Odoo Developer** based in Tunis, Tunisia — 5+ years building and customizing ERP solutions with **Odoo (v10 → v19)** and **Python**.
+**Senior Odoo Developer** based in Tunis, Tunisia — 5+ years building and customizing ERP solutions with **Odoo (v10 → v20)** and **Python**.
 
 🟢 **Available now** — open to remote roles and relocation.
 
