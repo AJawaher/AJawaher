@@ -13,17 +13,27 @@
 - **ERP integrations** — connecting Odoo with external systems and APIs
 - **Clean delivery** — Git workflows and CI/CD pipelines (GitLab)
 - **Python beyond Odoo** — currently working with speech recognition and machine translation models
-- **AI automation for Odoo** — Claude Code agents that turn a live Odoo instance into training videos, user guides and module documentation
+- **AI automation for Odoo** — 10 Claude Code agents covering the project lifecycle: module porting, code review, automated tests, UAT, translation, release notes, data migration and end-user documentation
 
 ## ⭐ Featured project
 
 ### [claude-odoo-agents](https://github.com/AJawaher/claude-odoo-agents)
 
-Three AI agents for Claude Code that produce **finished end-user material from a live Odoo 19 instance**:
+Ten AI agents for Claude Code that automate the **Odoo project lifecycle**, each field-tested on real Odoo 19 projects in throwaway databases:
 
-- 🎬 **Training videos**: Playwright drives Odoo with captions, click highlights and an offline AI voice-over (Piper TTS + ffmpeg), synced to within one frame, with `.srt` subtitles
-- 📄 **Word user guides**: 12-page `.docx` with annotated screenshots, a real table of contents, procedures and field reference tables built from the module's source code
-- 📘 **Module READMEs**: features traced to the code, install and usage, technical tables, cropped and annotated screenshots
+**Development and delivery**
+- 🔁 **Module porter**: ports a module across versions (e.g. 15 → 19), installs it and runs functional and UI checks; found runtime crashes a clean install missed
+- 🔍 **Code reviewer**: Odoo-specific audit (ACLs, record rules, `sudo()`, SQL, multi-company, accounting rules), each finding with evidence and a fix
+- 🧪 **Test writer**: TransactionCase / Form / access-rights tests run until green, with mutation checks to prove they catch bugs; found 3 real bugs
+- ✅ **UAT tester**: plain-language scenarios run in a real browser, checked on screen and in the database, with HTML / JSON / JUnit reports
+- 🌍 **Translator**: French and Arabic `.po` files validated, loaded in Odoo and checked in the right-to-left UI
+- 📝 **Release notes**: client notes with before/after screenshots, plus deployment steps and rehearsed migrations
+- 📥 **Data importer**: messy client spreadsheets turned into clean, idempotent imports with zero errors, a data-quality report and a go-live runbook
+
+**Documentation and training**
+- 🎬 **Training videos**: captions, click highlights and an offline AI voice-over (Piper TTS + ffmpeg), synced to within one frame, with `.srt` subtitles
+- 📄 **Word user guides**: annotated screenshots, a real table of contents, procedures and field tables built from the source code
+- 📘 **Module READMEs**: features traced to the code, technical tables and annotated screenshots
 
 [![Demo: the agent filling in an Odoo quotation with captions and highlights](https://raw.githubusercontent.com/AJawaher/claude-odoo-agents/main/docs/media/training-video-demo.gif)](https://github.com/AJawaher/claude-odoo-agents)
 
