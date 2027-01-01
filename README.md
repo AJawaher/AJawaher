@@ -9,11 +9,26 @@
 ## 🛠️ What I do
 
 - **Custom Odoo modules** — models, business logic, views, reports and access rules tailored to real business processes
-- **Multi-version Odoo work** — hands-on experience from v10 to v19, including adapting code across versions
+- **Multi-version Odoo work** — hands-on experience from v10 to v20, including adapting code across versions
 - **ERP integrations** — connecting Odoo with external systems and APIs
-- **Clean delivery** — Git workflows and CI/CD pipelines (GitLab)
+- **Clean delivery** — Git workflows, automated tests and CI/CD pipelines (GitLab, GitHub Actions)
 - **Python beyond Odoo** — currently working with speech recognition and machine translation models
 - **AI automation for Odoo** — 10 Claude Code agents covering the project lifecycle: module porting, code review, automated tests, UAT, translation, release notes, data migration and end-user documentation
+
+## 🧩 Odoo 19 modules
+
+Original modules, each with automated tests in GitHub Actions, French and Arabic translations and an illustrated README:
+
+| Module | What it does | Tests |
+|---|---|---|
+| [odoo-approval-engine](https://github.com/AJawaher/odoo-approval-engine) | Multi-level approvals on any button of any model, configured without code | 95 |
+| [odoo-rest-api](https://github.com/AJawaher/odoo-rest-api) | Versioned JSON REST API with OpenAPI docs, hashed API keys, whitelists and signed webhooks | 132 |
+| [odoo-kpi-dashboard](https://github.com/AJawaher/odoo-kpi-dashboard) | OWL and Chart.js KPI dashboards with period comparisons and targets, computed with the viewer's rights | 80 |
+| [odoo-employee-loans](https://github.com/AJawaher/odoo-employee-loans) | Loans and salary advances: policy checks, approval, repayment schedules and payroll deductions | 99 |
+
+Also: [odoo-document-expiry](https://github.com/AJawaher/odoo-document-expiry) (expiry tracker for any record),
+[odoo-field-widgets](https://github.com/AJawaher/odoo-field-widgets) (OWL clock and year pickers) and
+[odoo-dev-template](https://github.com/AJawaher/odoo-dev-template) (Docker dev environment and reusable CI).
 
 ## ⭐ Featured project
 
@@ -46,6 +61,8 @@ Ten AI agents for Claude Code that automate the **Odoo project lifecycle**, each
 ![XML](https://img.shields.io/badge/XML-005FAD?style=flat&logo=xml&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
