@@ -74,4 +74,6 @@ Software Engineering degree — ISSAT Sousse (2020)
 
 ## 📫 Get in touch
 
-Open to Odoo developer, technical consultant and Python roles — feel free to reach out.
+Open to Odoo developer, technical consultant and Python roles, remote or with relocation.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jawaher_Amara-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawaher-amara)
