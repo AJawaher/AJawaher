@@ -51,7 +51,7 @@
 | [odoo-kpi-dashboard](https://github.com/AJawaher/odoo-kpi-dashboard) | OWL and Chart.js KPI dashboards with period comparisons and targets, computed with the viewer's rights | 81 |
 | [odoo-xlsx-report-builder](https://github.com/AJawaher/odoo-xlsx-report-builder) | Excel reports on any model without code, downloaded or emailed on a schedule | 21 |
 | [odoo-audit-trail](https://github.com/AJawaher/odoo-audit-trail) | Who changed which field, when, and from what to what | 24 |
-| [odoo-field-widgets](https://github.com/AJawaher/odoo-field-widgets) | OWL clock and year pickers | 13 |
+| [odoo-field-widgets](https://github.com/AJawaher/odoo-field-widgets) | OWL clock and year pickers | 14 |
 
 Also: [odoo-dev-template](https://github.com/AJawaher/odoo-dev-template) (Docker dev environment and reusable CI).
 
