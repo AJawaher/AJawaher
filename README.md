@@ -41,7 +41,7 @@
 | [odoo-approval-engine](https://github.com/AJawaher/odoo-approval-engine) | Multi-level approvals on any button of any model, configured without code | 95 |
 | [odoo-employee-loans](https://github.com/AJawaher/odoo-employee-loans) | Loans and salary advances: policy checks, approval, repayment schedules and payroll deductions | 99 |
 | [odoo-hr-self-service](https://github.com/AJawaher/odoo-hr-self-service) | Time off, HR document requests and contact details from the employee portal | 28 |
-| [odoo-document-expiry](https://github.com/AJawaher/odoo-document-expiry) | Expiry tracker for any record: reminders, renewal chain and PDF report | 31 |
+| [odoo-document-expiry](https://github.com/AJawaher/odoo-document-expiry) | Expiry tracker for any record: reminders, renewal chain and PDF report | 36 |
 | [odoo-pos-manager-approval](https://github.com/AJawaher/odoo-pos-manager-approval) | Manager PIN for large discounts, price changes, refunds and deleted lines in the POS | 14 |
 
 **Reporting, control and UI**
