@@ -17,18 +17,43 @@
 
 ## 🧩 Odoo 19 modules
 
-Original modules, each with automated tests in GitHub Actions, French and Arabic translations and an illustrated README:
+14 open-source repositories (LGPL-3), each with automated tests in GitHub Actions and French and Arabic translations.
+
+**Integrations**
+
+| Module | What it does | Tests |
+|---|---|---|
+| [odoo-rest-api](https://github.com/AJawaher/odoo-rest-api) | Versioned JSON REST API with OpenAPI docs, hashed API keys, whitelists and signed webhooks | 137 |
+| [odoo-soap-connector](https://github.com/AJawaher/odoo-soap-connector) | No-code SOAP client: WSDL import, field mapping, controlled retries, masked call log, SSRF protection | 64 |
+| [odoo-sms-whatsapp-notify](https://github.com/AJawaher/odoo-sms-whatsapp-notify) | SMS and WhatsApp messages when records are created, change or reach a date | 26 |
+
+**Tunisia**
+
+| Module | What it does | Tests |
+|---|---|---|
+| [odoo-tn-withholding-tax](https://github.com/AJawaher/odoo-tn-withholding-tax) | Withholding tax on vendor payments, certificates and the monthly TEJ XML file | 21 |
+| [odoo-payment-tunisia](https://github.com/AJawaher/odoo-payment-tunisia) | Online payments in dinars with Flouci and Konnect (not yet run against the live services) | 19 |
+
+**Business processes**
 
 | Module | What it does | Tests |
 |---|---|---|
 | [odoo-approval-engine](https://github.com/AJawaher/odoo-approval-engine) | Multi-level approvals on any button of any model, configured without code | 95 |
-| [odoo-rest-api](https://github.com/AJawaher/odoo-rest-api) | Versioned JSON REST API with OpenAPI docs, hashed API keys, whitelists and signed webhooks | 132 |
-| [odoo-kpi-dashboard](https://github.com/AJawaher/odoo-kpi-dashboard) | OWL and Chart.js KPI dashboards with period comparisons and targets, computed with the viewer's rights | 80 |
 | [odoo-employee-loans](https://github.com/AJawaher/odoo-employee-loans) | Loans and salary advances: policy checks, approval, repayment schedules and payroll deductions | 99 |
+| [odoo-hr-self-service](https://github.com/AJawaher/odoo-hr-self-service) | Time off, HR document requests and contact details from the employee portal | 28 |
+| [odoo-document-expiry](https://github.com/AJawaher/odoo-document-expiry) | Expiry tracker for any record: reminders, renewal chain and PDF report | 31 |
+| [odoo-pos-manager-approval](https://github.com/AJawaher/odoo-pos-manager-approval) | Manager PIN for large discounts, price changes, refunds and deleted lines in the POS | 14 |
 
-Also: [odoo-document-expiry](https://github.com/AJawaher/odoo-document-expiry) (expiry tracker for any record),
-[odoo-field-widgets](https://github.com/AJawaher/odoo-field-widgets) (OWL clock and year pickers) and
-[odoo-dev-template](https://github.com/AJawaher/odoo-dev-template) (Docker dev environment and reusable CI).
+**Reporting, control and UI**
+
+| Module | What it does | Tests |
+|---|---|---|
+| [odoo-kpi-dashboard](https://github.com/AJawaher/odoo-kpi-dashboard) | OWL and Chart.js KPI dashboards with period comparisons and targets, computed with the viewer's rights | 81 |
+| [odoo-xlsx-report-builder](https://github.com/AJawaher/odoo-xlsx-report-builder) | Excel reports on any model without code, downloaded or emailed on a schedule | 21 |
+| [odoo-audit-trail](https://github.com/AJawaher/odoo-audit-trail) | Who changed which field, when, and from what to what | 24 |
+| [odoo-field-widgets](https://github.com/AJawaher/odoo-field-widgets) | OWL clock and year pickers | 13 |
+
+Also: [odoo-dev-template](https://github.com/AJawaher/odoo-dev-template) (Docker dev environment and reusable CI).
 
 ## ⭐ Featured project
 
